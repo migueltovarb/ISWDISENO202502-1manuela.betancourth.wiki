@@ -40,7 +40,7 @@ Aquí se organizan todas las páginas existentes del proyecto.
 
 ---
 
-## 8. Mapa de Historias del Usuario  
+## 8. USER STORYMAP
 🔗 [Abrir página](./8.-MAPA-DE-HISTORIAS-DEL-USUARIO)
 
 ---
